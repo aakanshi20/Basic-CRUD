@@ -1,0 +1,1007 @@
+[2025-11-06 16:42:02,701] INFO in views: Fetching all medicines
+[2025-11-06 16:42:02,756] DEBUG in views: Fetched 4 medicines
+[2025-11-06 16:50:44,483] INFO in views: Fetching all medicines
+[2025-11-06 16:50:44,826] DEBUG in views: Fetched 4 medicines
+[2025-11-06 17:39:26,380] INFO in views: Fetching medicine with id 1
+[2025-11-06 17:39:26,634] DEBUG in views: Medicine data fetched: {'id': 1, 'medicine_name': 'asprine', 'medicine_description': 'cure fever', 'medicine_price': '10.89', 'medicine_image': None, 'medicine_quantity': 10, 'is_deleted': 0, 'created_at': '2025-11-06T10:03:48.119779Z', 'updated_at': '2025-11-06T10:05:17.565649Z'}
+[2025-11-06 17:39:32,057] INFO in views: Fetching medicine with id 2
+[2025-11-06 17:39:32,087] DEBUG in views: Medicine data fetched: {'id': 2, 'medicine_name': 'gtregfhjf', 'medicine_description': 'cure fever', 'medicine_price': '40.00', 'medicine_image': None, 'medicine_quantity': 15, 'is_deleted': 0, 'created_at': '2025-11-06T10:04:44.983741Z', 'updated_at': '2025-11-06T10:04:44.983803Z'}
+[2025-11-06 17:40:06,983] ERROR in views: Error while creating medicine
+Traceback (most recent call last):
+  File "C:\Users\ad\Desktop\Project\backend\medicine\views.py", line 55, in post
+    if pk:
+       ^^
+UnboundLocalError: cannot access local variable 'pk' where it is not associated with a value
+[2025-11-06 17:41:03,310] ERROR in views: Error while creating medicine
+Traceback (most recent call last):
+  File "C:\Users\ad\Desktop\Project\backend\medicine\views.py", line 54, in post
+    if pk:
+       ^^
+UnboundLocalError: cannot access local variable 'pk' where it is not associated with a value
+[2025-11-06 17:41:34,552] ERROR in views: Error while creating medicine
+Traceback (most recent call last):
+  File "C:\Users\ad\Desktop\Project\backend\medicine\views.py", line 54, in post
+    if pk:
+       ^^
+UnboundLocalError: cannot access local variable 'pk' where it is not associated with a value
+[2025-11-06 17:41:35,813] ERROR in views: Error while creating medicine
+Traceback (most recent call last):
+  File "C:\Users\ad\Desktop\Project\backend\medicine\views.py", line 54, in post
+    if pk:
+       ^^
+UnboundLocalError: cannot access local variable 'pk' where it is not associated with a value
+[2025-11-06 17:42:03,732] INFO in views: Fetching medicine with id 1
+[2025-11-06 17:42:03,764] DEBUG in views: Medicine data fetched: {'id': 1, 'medicine_name': 'asprine', 'medicine_description': 'cure fever', 'medicine_price': '10.89', 'medicine_image': None, 'medicine_quantity': 10, 'is_deleted': 0, 'created_at': '2025-11-06T10:03:48.119779Z', 'updated_at': '2025-11-06T10:05:17.565649Z'}
+[2025-11-07 14:36:44,979] INFO in views: Creating a new medicine
+[2025-11-07 14:36:45,402] DEBUG in views: Medicine created successfully
+[2025-11-07 14:37:06,385] INFO in views: Creating a new medicine
+[2025-11-07 14:37:06,455] DEBUG in views: Medicine created successfully
+[2025-11-07 14:38:52,060] INFO in views: Creating a new medicine
+[2025-11-07 14:38:52,361] ERROR in log: Internal Server Error: /medicine/createMedicine/
+Traceback (most recent call last):
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\rest_framework\views.py", line 517, in dispatch
+    self.response = self.finalize_response(request, response, *args, **kwargs)
+                    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\rest_framework\views.py", line 429, in finalize_response
+    assert isinstance(response, HttpResponseBase), (
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected a `Response`, `HttpResponse` or `StreamingHttpResponse` to be returned from the view, but received a `<class 'NoneType'>`
+[2025-11-07 14:40:16,378] INFO in views: Creating a new medicine
+[2025-11-07 14:40:16,396] ERROR in log: Internal Server Error: /medicine/createMedicine/
+Traceback (most recent call last):
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\rest_framework\views.py", line 517, in dispatch
+    self.response = self.finalize_response(request, response, *args, **kwargs)
+                    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\rest_framework\views.py", line 429, in finalize_response
+    assert isinstance(response, HttpResponseBase), (
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected a `Response`, `HttpResponse` or `StreamingHttpResponse` to be returned from the view, but received a `<class 'NoneType'>`
+[2025-11-07 14:43:12,886] INFO in views: Creating a new medicine
+[2025-11-07 14:43:13,147] DEBUG in views: Medicine created successfully
+[2025-11-07 14:43:22,172] INFO in views: Fetching medicine with id 2
+[2025-11-07 14:43:22,240] DEBUG in views: Medicine data fetched: {'id': 2, 'medicine_name': 'gtregfhjf', 'medicine_description': 'cure fever', 'medicine_price': '40.00', 'medicine_image': None, 'medicine_quantity': 15, 'is_deleted': 0, 'created_at': '2025-11-06T10:04:44.983741Z', 'updated_at': '2025-11-06T10:04:44.983803Z'}
+[2025-11-07 14:43:27,967] INFO in views: Fetching medicine with id 1
+[2025-11-07 14:43:28,014] DEBUG in views: Medicine data fetched: {'id': 1, 'medicine_name': 'asprine', 'medicine_description': 'cure fever', 'medicine_price': '10.89', 'medicine_image': None, 'medicine_quantity': 10, 'is_deleted': 0, 'created_at': '2025-11-06T10:03:48.119779Z', 'updated_at': '2025-11-06T10:05:17.565649Z'}
+[2025-11-07 14:43:35,067] INFO in views: Fetching all medicines
+[2025-11-07 14:43:35,107] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:43:57,912] INFO in views: Creating a new medicine
+[2025-11-07 14:43:57,952] ERROR in log: Internal Server Error: /medicine/createMedicine/
+Traceback (most recent call last):
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\rest_framework\views.py", line 517, in dispatch
+    self.response = self.finalize_response(request, response, *args, **kwargs)
+                    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ad\Desktop\Project\env\Lib\site-packages\rest_framework\views.py", line 429, in finalize_response
+    assert isinstance(response, HttpResponseBase), (
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected a `Response`, `HttpResponse` or `StreamingHttpResponse` to be returned from the view, but received a `<class 'NoneType'>`
+[2025-11-07 14:50:30,313] INFO in views: Creating a new medicine
+[2025-11-07 14:50:30,317] WARNING in views: Validation failed: {'medicine_image': [ErrorDetail(string='The submitted data was not a file. Check the encoding type on the form.', code='invalid')]}
+[2025-11-07 14:50:30,355] INFO in views: Fetching all medicines
+[2025-11-07 14:50:30,384] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:50:57,939] INFO in views: Fetching all medicines
+[2025-11-07 14:50:57,944] INFO in views: Fetching all medicines
+[2025-11-07 14:50:57,962] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:50:57,971] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:00,059] INFO in views: Fetching all medicines
+[2025-11-07 14:51:00,062] INFO in views: Fetching all medicines
+[2025-11-07 14:51:00,070] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:00,075] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:00,316] INFO in views: Fetching all medicines
+[2025-11-07 14:51:00,318] INFO in views: Fetching all medicines
+[2025-11-07 14:51:00,325] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:00,329] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:00,515] INFO in views: Fetching all medicines
+[2025-11-07 14:51:00,518] INFO in views: Fetching all medicines
+[2025-11-07 14:51:00,524] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:00,536] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:00,922] INFO in views: Fetching all medicines
+[2025-11-07 14:51:00,925] INFO in views: Fetching all medicines
+[2025-11-07 14:51:00,944] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:00,947] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,138] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,141] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,146] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,150] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,322] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,324] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,330] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,346] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,503] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,506] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,511] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,516] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,651] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,653] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,659] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,663] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,806] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,808] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,813] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,816] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,969] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,971] INFO in views: Fetching all medicines
+[2025-11-07 14:51:01,976] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:01,996] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,135] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,138] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,143] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,144] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,306] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,310] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,313] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,318] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,538] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,540] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,543] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,547] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,748] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,750] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,756] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,757] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,940] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,941] INFO in views: Fetching all medicines
+[2025-11-07 14:51:02,946] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:02,961] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,145] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,148] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,153] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,154] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,317] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,319] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,324] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,328] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,488] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,489] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,511] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,512] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,702] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,705] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,722] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,725] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,905] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,906] INFO in views: Fetching all medicines
+[2025-11-07 14:51:03,912] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:03,915] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:04,140] INFO in views: Fetching all medicines
+[2025-11-07 14:51:04,142] INFO in views: Fetching all medicines
+[2025-11-07 14:51:04,147] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:04,148] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:04,356] INFO in views: Fetching all medicines
+[2025-11-07 14:51:04,358] INFO in views: Fetching all medicines
+[2025-11-07 14:51:04,363] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:51:04,368] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:54:11,667] INFO in views: Fetching all medicines
+[2025-11-07 14:54:11,670] INFO in views: Fetching all medicines
+[2025-11-07 14:54:11,678] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:54:11,690] DEBUG in views: Fetched 7 medicines
+[2025-11-07 14:54:24,810] INFO in views: Deleting a medicine by id
+[2025-11-07 14:54:24,879] DEBUG in views: Medicine deleted successfully
+[2025-11-07 14:54:24,886] INFO in views: Fetching all medicines
+[2025-11-07 14:54:24,890] DEBUG in views: Fetched 6 medicines
+[2025-11-07 14:54:26,422] INFO in views: Deleting a medicine by id
+[2025-11-07 14:54:26,462] DEBUG in views: Medicine deleted successfully
+[2025-11-07 14:54:26,470] INFO in views: Fetching all medicines
+[2025-11-07 14:54:26,499] DEBUG in views: Fetched 5 medicines
+[2025-11-07 14:54:27,299] INFO in views: Deleting a medicine by id
+[2025-11-07 14:54:27,336] DEBUG in views: Medicine deleted successfully
+[2025-11-07 14:54:27,340] INFO in views: Fetching all medicines
+[2025-11-07 14:54:27,363] DEBUG in views: Fetched 4 medicines
+[2025-11-07 14:54:28,473] INFO in views: Deleting a medicine by id
+[2025-11-07 14:54:28,508] DEBUG in views: Medicine deleted successfully
+[2025-11-07 14:54:28,512] INFO in views: Fetching all medicines
+[2025-11-07 14:54:28,527] DEBUG in views: Fetched 3 medicines
+[2025-11-07 14:54:29,553] INFO in views: Deleting a medicine by id
+[2025-11-07 14:54:29,590] DEBUG in views: Medicine deleted successfully
+[2025-11-07 14:54:29,598] INFO in views: Fetching all medicines
+[2025-11-07 14:54:29,615] DEBUG in views: Fetched 2 medicines
+[2025-11-07 14:54:33,841] INFO in views: Updating a medicine by id
+[2025-11-07 14:54:33,872] WARNING in views: Medicine with id 1 does not exist
+[2025-11-07 14:54:33,879] INFO in views: Fetching all medicines
+[2025-11-07 14:54:33,890] DEBUG in views: Fetched 2 medicines
+[2025-11-07 14:54:37,074] INFO in views: Creating a new medicine
+[2025-11-07 14:54:37,077] WARNING in views: Validation failed: {'medicine_image': [ErrorDetail(string='The submitted data was not a file. Check the encoding type on the form.', code='invalid')]}
+[2025-11-07 14:54:37,081] INFO in views: Fetching all medicines
+[2025-11-07 14:54:37,085] DEBUG in views: Fetched 2 medicines
+[2025-11-07 14:54:58,291] INFO in views: Creating a new medicine
+[2025-11-07 14:54:58,292] INFO in views: Creating a new medicine
+[2025-11-07 14:54:58,294] INFO in views: Creating a new medicine
+[2025-11-07 14:54:58,294] INFO in views: Creating a new medicine
+[2025-11-07 14:54:58,295] INFO in views: Creating a new medicine
+[2025-11-07 14:54:58,297] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,011] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,093] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,164] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,170] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,413] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,418] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,419] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,420] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,420] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,421] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,421] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,431] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,437] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,439] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,446] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,447] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,466] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,468] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,468] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,471] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,474] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,476] INFO in views: Creating a new medicine
+[2025-11-07 14:54:59,477] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,482] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,485] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,485] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,492] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,500] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,502] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,507] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,511] DEBUG in views: Fetched 17 medicines
+[2025-11-07 14:54:59,511] DEBUG in views: Medicine created successfully
+[2025-11-07 14:54:59,516] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,519] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,520] DEBUG in views: Fetched 17 medicines
+[2025-11-07 14:54:59,527] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,529] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,531] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,538] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,533] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,539] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,546] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,563] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,566] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,585] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,603] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,616] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,621] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,622] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,624] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,636] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,644] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,656] INFO in views: Fetching all medicines
+[2025-11-07 14:54:59,663] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,673] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,682] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,688] DEBUG in views: Fetched 18 medicines
+[2025-11-07 14:54:59,689] DEBUG in views: Fetched 18 medicines
+[2025-11-07 15:01:38,049] INFO in views: Fetching all medicines
+[2025-11-07 15:01:38,056] INFO in views: Fetching all medicines
+[2025-11-07 15:01:38,095] DEBUG in views: Fetched 18 medicines
+[2025-11-07 15:01:38,101] DEBUG in views: Fetched 18 medicines
+[2025-11-07 15:01:39,339] INFO in views: Fetching all medicines
+[2025-11-07 15:01:39,342] INFO in views: Fetching all medicines
+[2025-11-07 15:01:39,348] DEBUG in views: Fetched 18 medicines
+[2025-11-07 15:01:39,354] DEBUG in views: Fetched 18 medicines
+[2025-11-07 15:02:00,037] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:00,074] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:00,079] INFO in views: Fetching all medicines
+[2025-11-07 15:02:00,091] DEBUG in views: Fetched 17 medicines
+[2025-11-07 15:02:00,352] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:00,365] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:00,370] INFO in views: Fetching all medicines
+[2025-11-07 15:02:00,386] DEBUG in views: Fetched 16 medicines
+[2025-11-07 15:02:00,512] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:00,540] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:00,545] INFO in views: Fetching all medicines
+[2025-11-07 15:02:00,552] DEBUG in views: Fetched 15 medicines
+[2025-11-07 15:02:00,656] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:00,667] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:00,673] INFO in views: Fetching all medicines
+[2025-11-07 15:02:00,679] DEBUG in views: Fetched 14 medicines
+[2025-11-07 15:02:00,818] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:00,827] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:00,831] INFO in views: Fetching all medicines
+[2025-11-07 15:02:00,836] DEBUG in views: Fetched 13 medicines
+[2025-11-07 15:02:00,954] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:00,965] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:00,976] INFO in views: Fetching all medicines
+[2025-11-07 15:02:01,002] DEBUG in views: Fetched 12 medicines
+[2025-11-07 15:02:01,260] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:01,267] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:01,275] INFO in views: Fetching all medicines
+[2025-11-07 15:02:01,290] DEBUG in views: Fetched 11 medicines
+[2025-11-07 15:02:01,418] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:01,434] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:01,438] INFO in views: Fetching all medicines
+[2025-11-07 15:02:01,443] DEBUG in views: Fetched 10 medicines
+[2025-11-07 15:02:03,043] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:03,062] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:03,066] INFO in views: Fetching all medicines
+[2025-11-07 15:02:03,087] DEBUG in views: Fetched 9 medicines
+[2025-11-07 15:02:03,592] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:03,630] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:03,639] INFO in views: Fetching all medicines
+[2025-11-07 15:02:03,671] DEBUG in views: Fetched 8 medicines
+[2025-11-07 15:02:05,044] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:05,076] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:05,080] INFO in views: Fetching all medicines
+[2025-11-07 15:02:05,105] DEBUG in views: Fetched 7 medicines
+[2025-11-07 15:02:06,021] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:06,040] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:06,044] INFO in views: Fetching all medicines
+[2025-11-07 15:02:06,066] DEBUG in views: Fetched 6 medicines
+[2025-11-07 15:02:06,854] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:06,872] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:06,876] INFO in views: Fetching all medicines
+[2025-11-07 15:02:06,899] DEBUG in views: Fetched 5 medicines
+[2025-11-07 15:02:07,724] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:07,758] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:07,765] INFO in views: Fetching all medicines
+[2025-11-07 15:02:07,785] DEBUG in views: Fetched 4 medicines
+[2025-11-07 15:02:08,871] INFO in views: Deleting a medicine by id
+[2025-11-07 15:02:08,907] DEBUG in views: Medicine deleted successfully
+[2025-11-07 15:02:08,915] INFO in views: Fetching all medicines
+[2025-11-07 15:02:08,934] DEBUG in views: Fetched 3 medicines
+[2025-11-07 15:23:43,121] INFO in views: Fetching all medicines
+[2025-11-07 15:23:43,123] INFO in views: Fetching all medicines
+[2025-11-07 15:23:43,334] DEBUG in views: Fetched 3 medicines
+[2025-11-07 15:23:43,334] DEBUG in views: Fetched 3 medicines
+[2025-11-07 15:33:05,668] INFO in views: Creating a new medicine
+[2025-11-07 15:33:06,059] DEBUG in views: Medicine created successfully
+[2025-11-07 15:33:06,076] INFO in views: Fetching all medicines
+[2025-11-07 15:33:06,097] DEBUG in views: Fetched 4 medicines
+[2025-11-07 15:34:27,417] INFO in views: Updating a medicine by id
+[2025-11-07 15:34:27,476] WARNING in views: Invalid data
+[2025-11-07 15:34:27,488] INFO in views: Fetching all medicines
+[2025-11-07 15:34:27,528] DEBUG in views: Fetched 4 medicines
+[2025-11-07 15:36:05,492] INFO in views: Updating a medicine by id
+[2025-11-07 15:36:05,610] DEBUG in views: Medicine updated successfully
+[2025-11-07 15:36:05,636] INFO in views: Fetching all medicines
+[2025-11-07 15:36:05,661] DEBUG in views: Fetched 4 medicines
+[2025-11-07 15:36:21,501] INFO in views: Updating a medicine by id
+[2025-11-07 15:36:21,532] WARNING in views: Invalid data
+[2025-11-07 15:36:21,536] INFO in views: Fetching all medicines
+[2025-11-07 15:36:21,542] DEBUG in views: Fetched 4 medicines
+[2025-11-07 15:36:55,555] INFO in views: Updating a medicine by id
+[2025-11-07 15:36:55,680] DEBUG in views: Medicine updated successfully
+[2025-11-07 15:36:55,716] INFO in views: Fetching all medicines
+[2025-11-07 15:36:55,829] DEBUG in views: Fetched 4 medicines
+[2025-11-07 15:39:04,792] INFO in views: Creating a new medicine
+[2025-11-07 15:39:04,794] WARNING in views: Validation failed: {'medicine_image': [ErrorDetail(string='The submitted data was not a file. Check the encoding type on the form.', code='invalid')]}
+[2025-11-07 15:39:04,809] INFO in views: Fetching all medicines
+[2025-11-07 15:39:04,819] DEBUG in views: Fetched 4 medicines
+[2025-11-07 15:40:00,189] INFO in views: Creating a new medicine
+[2025-11-07 15:40:00,355] DEBUG in views: Medicine created successfully
+[2025-11-07 15:40:00,361] INFO in views: Fetching all medicines
+[2025-11-07 15:40:00,379] DEBUG in views: Fetched 5 medicines
+[2025-11-07 15:40:48,156] INFO in views: Updating a medicine by id
+[2025-11-07 15:40:48,192] WARNING in views: Invalid data
+[2025-11-07 15:40:48,196] INFO in views: Fetching all medicines
+[2025-11-07 15:40:48,216] DEBUG in views: Fetched 5 medicines
+[2025-11-07 15:41:58,587] INFO in views: Updating a medicine by id
+[2025-11-07 15:41:58,611] WARNING in views: Invalid data
+[2025-11-07 15:41:58,614] INFO in views: Fetching all medicines
+[2025-11-07 15:41:58,641] DEBUG in views: Fetched 5 medicines
+[2025-11-07 15:42:37,449] INFO in views: Updating a medicine by id
+[2025-11-07 15:42:37,468] WARNING in views: Invalid data
+[2025-11-07 15:42:37,473] INFO in views: Fetching all medicines
+[2025-11-07 15:42:37,489] DEBUG in views: Fetched 5 medicines
+[2025-11-07 15:43:55,769] INFO in views: Fetching all medicines
+[2025-11-07 15:43:55,771] INFO in views: Fetching all medicines
+[2025-11-07 15:43:55,783] DEBUG in views: Fetched 5 medicines
+[2025-11-07 15:43:55,784] DEBUG in views: Fetched 5 medicines
+[2025-11-07 15:44:18,342] INFO in views: Updating a medicine by id
+[2025-11-07 15:44:18,390] WARNING in views: Invalid data
+[2025-11-07 15:44:18,401] INFO in views: Fetching all medicines
+[2025-11-07 15:44:18,407] DEBUG in views: Fetched 5 medicines
+[2025-11-07 15:54:14,118] INFO in views: Creating a new medicine
+[2025-11-07 15:54:14,256] DEBUG in views: Medicine created successfully
+[2025-11-07 15:54:14,265] INFO in views: Fetching all medicines
+[2025-11-07 15:54:14,283] DEBUG in views: Fetched 6 medicines
+[2025-11-07 15:54:35,408] INFO in views: Creating a new medicine
+[2025-11-07 15:54:35,441] DEBUG in views: Medicine created successfully
+[2025-11-07 15:54:35,446] INFO in views: Fetching all medicines
+[2025-11-07 15:54:35,453] DEBUG in views: Fetched 7 medicines
+[2025-11-07 15:55:00,965] INFO in views: Creating a new medicine
+[2025-11-07 15:55:00,969] WARNING in views: Validation failed: {'medicine_image': [ErrorDetail(string='The submitted data was not a file. Check the encoding type on the form.', code='invalid')]}
+[2025-11-07 15:55:00,974] INFO in views: Fetching all medicines
+[2025-11-07 15:55:00,993] DEBUG in views: Fetched 7 medicines
+[2025-11-07 15:55:22,660] INFO in views: Creating a new medicine
+[2025-11-07 15:55:22,692] DEBUG in views: Medicine created successfully
+[2025-11-07 15:55:22,699] INFO in views: Fetching all medicines
+[2025-11-07 15:55:22,736] DEBUG in views: Fetched 8 medicines
+[2025-11-07 15:56:01,533] INFO in views: Updating a medicine by id
+[2025-11-07 15:56:01,568] WARNING in views: Invalid data
+[2025-11-07 15:56:01,575] INFO in views: Fetching all medicines
+[2025-11-07 15:56:01,602] DEBUG in views: Fetched 8 medicines
+[2025-11-07 15:56:29,829] INFO in views: Updating a medicine by id
+[2025-11-07 15:56:29,873] DEBUG in views: Medicine updated successfully
+[2025-11-07 15:56:29,880] INFO in views: Fetching all medicines
+[2025-11-07 15:56:29,887] DEBUG in views: Fetched 8 medicines
+[2025-11-07 15:58:07,128] INFO in views: Updating a medicine by id
+[2025-11-07 15:58:07,283] DEBUG in views: Medicine updated successfully
+[2025-11-07 15:58:07,304] INFO in views: Fetching all medicines
+[2025-11-07 15:58:07,321] DEBUG in views: Fetched 8 medicines
+[2025-11-07 16:18:38,831] INFO in views: Fetching all medicines
+[2025-11-07 16:18:38,765] INFO in views: Fetching all medicines
+[2025-11-07 16:18:40,819] DEBUG in views: Fetched 8 medicines
+[2025-11-07 16:18:40,821] DEBUG in views: Fetched 8 medicines
+[2025-11-07 16:31:57,370] INFO in views: Fetching all medicines
+[2025-11-07 16:31:57,378] INFO in views: Fetching all medicines
+[2025-11-07 16:31:57,426] DEBUG in views: Fetched 8 medicines
+[2025-11-07 16:31:57,427] DEBUG in views: Fetched 8 medicines
+[2025-11-07 16:54:03,506] INFO in views: Fetching all medicines
+[2025-11-07 16:54:03,510] INFO in views: Fetching all medicines
+[2025-11-07 16:54:04,016] DEBUG in views: Fetched 8 medicines
+[2025-11-07 16:54:04,018] DEBUG in views: Fetched 8 medicines
+[2025-11-07 16:55:18,463] INFO in views: Fetching all medicines
+[2025-11-07 16:55:18,476] INFO in views: Fetching all medicines
+[2025-11-07 16:55:18,523] DEBUG in views: Fetched 8 medicines
+[2025-11-07 16:55:18,622] DEBUG in views: Fetched 8 medicines
+[2025-11-07 17:03:20,277] INFO in views: Fetching all medicines
+[2025-11-07 17:03:20,296] INFO in views: Fetching all medicines
+[2025-11-07 17:03:20,326] DEBUG in views: Fetched 8 medicines
+[2025-11-07 17:03:20,339] DEBUG in views: Fetched 8 medicines
+[2025-11-07 17:45:19,009] INFO in views: Fetching all medicines
+[2025-11-07 17:45:19,014] INFO in views: Fetching all medicines
+[2025-11-07 17:45:19,331] DEBUG in views: Fetched 8 medicines
+[2025-11-07 17:45:19,333] DEBUG in views: Fetched 8 medicines
+[2025-11-07 17:46:05,610] INFO in views: Creating a new medicine
+[2025-11-07 17:46:06,187] DEBUG in views: Medicine created successfully
+[2025-11-07 17:46:06,197] INFO in views: Fetching all medicines
+[2025-11-07 17:46:06,218] DEBUG in views: Fetched 9 medicines
+[2025-11-07 17:47:27,245] INFO in views: Creating a new medicine
+[2025-11-07 17:47:27,303] DEBUG in views: Medicine created successfully
+[2025-11-07 17:47:49,283] INFO in views: Fetching all medicines
+[2025-11-07 17:47:49,323] DEBUG in views: Fetched 10 medicines
+[2025-11-07 17:48:18,977] INFO in views: Updating a medicine by id
+[2025-11-07 17:48:19,017] WARNING in views: Medicine with id 1 does not exist
+[2025-11-07 17:55:39,205] INFO in views: Fetching all medicines
+[2025-11-07 17:55:39,210] INFO in views: Fetching all medicines
+[2025-11-07 17:55:39,238] DEBUG in views: Fetched 10 medicines
+[2025-11-07 17:55:39,245] DEBUG in views: Fetched 10 medicines
+[2025-11-07 17:57:11,886] INFO in views: Fetching all medicines
+[2025-11-07 17:57:11,890] INFO in views: Fetching all medicines
+[2025-11-07 17:57:11,917] DEBUG in views: Fetched 10 medicines
+[2025-11-07 17:57:11,924] DEBUG in views: Fetched 10 medicines
+[2025-11-07 18:07:03,778] INFO in views: Fetching all medicines
+[2025-11-07 18:07:03,789] INFO in views: Fetching all medicines
+[2025-11-07 18:07:04,064] DEBUG in views: Fetched 10 medicines
+[2025-11-07 18:07:04,130] DEBUG in views: Fetched 10 medicines
+[2025-11-07 18:49:42,927] INFO in views: Fetching all medicines
+[2025-11-07 18:49:42,925] INFO in views: Fetching all medicines
+[2025-11-07 18:49:43,418] DEBUG in views: Fetched 10 medicines
+[2025-11-07 18:49:43,467] DEBUG in views: Fetched 10 medicines
+[2025-11-07 18:50:18,911] INFO in views: Creating a new medicine
+[2025-11-07 18:50:19,175] DEBUG in views: Medicine created successfully
+[2025-11-07 18:50:19,183] INFO in views: Fetching all medicines
+[2025-11-07 18:50:19,217] DEBUG in views: Fetched 11 medicines
+[2025-11-07 18:59:09,476] INFO in views: Fetching all medicines
+[2025-11-07 18:59:09,477] INFO in views: Fetching all medicines
+[2025-11-07 18:59:10,183] DEBUG in views: Fetched 11 medicines
+[2025-11-07 18:59:10,183] DEBUG in views: Fetched 11 medicines
+[2025-11-07 19:53:34,237] INFO in views: Fetching all medicines
+[2025-11-07 19:53:34,239] INFO in views: Fetching all medicines
+[2025-11-07 19:53:34,291] DEBUG in views: Fetched 11 medicines
+[2025-11-07 19:53:34,297] DEBUG in views: Fetched 11 medicines
+[2025-11-07 19:53:47,281] INFO in views: Fetching all medicines
+[2025-11-07 19:53:47,285] INFO in views: Fetching all medicines
+[2025-11-07 19:53:47,386] DEBUG in views: Fetched 11 medicines
+[2025-11-07 19:53:47,392] DEBUG in views: Fetched 11 medicines
+[2025-11-07 20:01:05,217] INFO in views: Fetching all medicines
+[2025-11-07 20:01:05,224] INFO in views: Fetching all medicines
+[2025-11-07 20:01:05,255] DEBUG in views: Fetched 11 medicines
+[2025-11-07 20:01:05,261] DEBUG in views: Fetched 11 medicines
+[2025-11-07 21:02:55,709] INFO in views: Fetching all medicines
+[2025-11-07 21:02:55,722] INFO in views: Fetching all medicines
+[2025-11-07 21:02:55,745] DEBUG in views: Fetched 11 medicines
+[2025-11-07 21:02:55,753] DEBUG in views: Fetched 11 medicines
+[2025-11-07 21:08:18,712] INFO in views: Fetching all medicines
+[2025-11-07 21:08:18,720] INFO in views: Fetching all medicines
+[2025-11-07 21:08:18,735] DEBUG in views: Fetched 11 medicines
+[2025-11-07 21:08:18,739] DEBUG in views: Fetched 11 medicines
+[2025-11-07 21:30:34,468] INFO in views: Fetching all medicines
+[2025-11-07 21:30:34,473] INFO in views: Fetching all medicines
+[2025-11-07 21:30:34,487] DEBUG in views: Fetched 11 medicines
+[2025-11-07 21:30:34,493] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:36:53,779] INFO in views: Fetching all medicines
+[2025-11-08 02:36:53,781] INFO in views: Fetching all medicines
+[2025-11-08 02:36:53,835] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:36:53,838] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:37:30,241] INFO in views: Fetching all medicines
+[2025-11-08 02:37:30,243] INFO in views: Fetching all medicines
+[2025-11-08 02:37:30,258] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:37:30,262] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:39:57,524] INFO in views: Fetching all medicines
+[2025-11-08 02:39:57,537] INFO in views: Fetching all medicines
+[2025-11-08 02:39:57,556] INFO in views: Fetching all medicines
+[2025-11-08 02:39:57,561] INFO in views: Fetching all medicines
+[2025-11-08 02:39:57,566] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:39:57,576] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:39:57,585] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:39:57,590] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:40:04,127] INFO in views: Fetching all medicines
+[2025-11-08 02:40:04,131] INFO in views: Fetching all medicines
+[2025-11-08 02:40:04,139] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:40:04,157] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:40:55,070] INFO in views: Fetching all medicines
+[2025-11-08 02:40:55,072] INFO in views: Fetching all medicines
+[2025-11-08 02:40:55,079] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:40:55,084] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:41:57,673] INFO in views: Fetching all medicines
+[2025-11-08 02:41:57,678] INFO in views: Fetching all medicines
+[2025-11-08 02:41:57,688] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:41:57,689] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:41:59,495] INFO in views: Fetching all medicines
+[2025-11-08 02:41:59,496] INFO in views: Fetching all medicines
+[2025-11-08 02:41:59,510] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:41:59,522] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:42:15,997] INFO in views: Fetching all medicines
+[2025-11-08 02:42:15,997] INFO in views: Fetching all medicines
+[2025-11-08 02:42:16,004] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:42:16,020] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:49:43,284] INFO in views: Fetching all medicines
+[2025-11-08 02:49:43,287] INFO in views: Fetching all medicines
+[2025-11-08 02:49:43,316] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:49:43,316] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:49:52,886] INFO in views: Fetching all medicines
+[2025-11-08 02:49:52,922] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:50:04,660] INFO in views: Fetching all medicines
+[2025-11-08 02:50:04,662] INFO in views: Fetching all medicines
+[2025-11-08 02:50:04,677] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:50:04,688] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:50:28,009] INFO in views: Fetching all medicines
+[2025-11-08 02:50:28,011] INFO in views: Fetching all medicines
+[2025-11-08 02:50:28,025] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:50:28,026] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:50:46,886] INFO in views: Fetching all medicines
+[2025-11-08 02:50:46,891] INFO in views: Fetching all medicines
+[2025-11-08 02:50:46,906] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:50:46,917] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:51:14,934] ERROR in views: None
+[2025-11-08 02:52:02,510] INFO in views: Fetching all medicines
+[2025-11-08 02:52:02,512] INFO in views: Fetching all medicines
+[2025-11-08 02:52:02,522] DEBUG in views: Fetched 11 medicines
+[2025-11-08 02:52:02,538] DEBUG in views: Fetched 11 medicines
+[2025-11-08 08:27:54,594] INFO in views: Fetching all medicines
+[2025-11-08 08:27:54,595] INFO in views: Fetching all medicines
+[2025-11-08 08:27:54,627] DEBUG in views: Fetched 11 medicines
+[2025-11-08 08:27:54,628] DEBUG in views: Fetched 11 medicines
+[2025-11-08 08:39:45,613] INFO in views: Fetching all medicines
+[2025-11-08 08:39:45,618] INFO in views: Fetching all medicines
+[2025-11-08 08:39:45,635] DEBUG in views: Fetched 11 medicines
+[2025-11-08 08:39:45,641] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:15:17,980] INFO in views: Fetching all medicines
+[2025-11-08 09:15:17,983] INFO in views: Fetching all medicines
+[2025-11-08 09:15:18,021] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:15:18,022] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:19:53,727] INFO in views: Fetching all medicines
+[2025-11-08 09:19:53,729] INFO in views: Fetching all medicines
+[2025-11-08 09:19:53,760] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:19:53,761] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:21:12,332] INFO in views: Fetching all medicines
+[2025-11-08 09:21:12,334] INFO in views: Fetching all medicines
+[2025-11-08 09:21:12,352] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:21:12,353] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:21:43,519] ERROR in views: None
+[2025-11-08 09:24:18,915] ERROR in views: None
+[2025-11-08 09:24:26,115] INFO in views: Fetching all medicines
+[2025-11-08 09:24:26,120] INFO in views: Fetching all medicines
+[2025-11-08 09:24:26,137] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:24:26,143] DEBUG in views: Fetched 11 medicines
+[2025-11-08 09:24:43,134] ERROR in views: None
+[2025-11-08 09:25:23,835] ERROR in views: None
+[2025-11-08 09:27:36,372] INFO in views: Creating a new medicine
+[2025-11-08 09:27:36,910] DEBUG in views: Medicine created successfully
+[2025-11-08 09:27:37,925] INFO in views: Fetching all medicines
+[2025-11-08 09:27:37,940] DEBUG in views: Fetched 12 medicines
+[2025-11-08 09:51:34,104] INFO in views: Fetching all medicines
+[2025-11-08 09:51:34,109] INFO in views: Fetching all medicines
+[2025-11-08 09:51:34,126] DEBUG in views: Fetched 12 medicines
+[2025-11-08 09:51:34,134] DEBUG in views: Fetched 12 medicines
+[2025-11-08 10:23:32,099] INFO in views: Fetching all medicines
+[2025-11-08 10:23:32,099] INFO in views: Fetching all medicines
+[2025-11-08 10:23:32,120] DEBUG in views: Fetched 12 medicines
+[2025-11-08 10:23:32,127] DEBUG in views: Fetched 12 medicines
+[2025-11-08 10:29:25,420] INFO in views: Fetching all medicines
+[2025-11-08 10:29:25,425] INFO in views: Fetching all medicines
+[2025-11-08 10:29:25,438] DEBUG in views: Fetched 12 medicines
+[2025-11-08 10:29:25,443] DEBUG in views: Fetched 12 medicines
+[2025-11-08 10:37:49,039] INFO in views: Fetching all medicines
+[2025-11-08 10:37:49,045] INFO in views: Fetching all medicines
+[2025-11-08 10:37:49,060] DEBUG in views: Fetched 12 medicines
+[2025-11-08 10:37:49,066] DEBUG in views: Fetched 12 medicines
+[2025-11-08 11:46:54,278] INFO in views: Fetching all medicines
+[2025-11-08 11:46:54,287] INFO in views: Fetching all medicines
+[2025-11-08 11:46:54,312] DEBUG in views: Fetched 12 medicines
+[2025-11-08 11:46:54,320] DEBUG in views: Fetched 12 medicines
+[2025-11-08 11:59:45,573] INFO in views: Creating a new medicine
+[2025-11-08 11:59:45,773] DEBUG in views: Medicine created successfully
+[2025-11-08 11:59:46,795] INFO in views: Fetching all medicines
+[2025-11-08 11:59:46,802] DEBUG in views: Fetched 13 medicines
+[2025-11-08 12:16:46,152] INFO in views: Fetching all medicines
+[2025-11-08 12:16:46,156] INFO in views: Fetching all medicines
+[2025-11-08 12:16:46,168] DEBUG in views: Fetched 13 medicines
+[2025-11-08 12:16:46,177] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:27:35,926] INFO in views: Fetching all medicines
+[2025-11-08 14:27:35,930] INFO in views: Fetching all medicines
+[2025-11-08 14:27:36,068] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:27:36,080] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:35:52,225] INFO in views: Fetching all medicines
+[2025-11-08 14:35:52,231] INFO in views: Fetching all medicines
+[2025-11-08 14:35:52,246] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:35:52,246] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:35:53,262] INFO in views: Fetching all medicines
+[2025-11-08 14:35:53,262] INFO in views: Fetching all medicines
+[2025-11-08 14:35:53,272] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:35:53,283] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:53:44,542] INFO in views: Fetching all medicines
+[2025-11-08 14:53:44,544] INFO in views: Fetching all medicines
+[2025-11-08 14:53:44,562] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:53:44,573] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:55:54,018] INFO in views: Fetching all medicines
+[2025-11-08 14:55:54,021] INFO in views: Fetching all medicines
+[2025-11-08 14:55:54,028] DEBUG in views: Fetched 13 medicines
+[2025-11-08 14:55:54,033] DEBUG in views: Fetched 13 medicines
+[2025-11-08 15:16:25,162] INFO in views: Fetching all medicines
+[2025-11-08 15:16:25,169] INFO in views: Fetching all medicines
+[2025-11-08 15:16:25,178] DEBUG in views: Fetched 13 medicines
+[2025-11-08 15:16:25,187] DEBUG in views: Fetched 13 medicines
+[2025-11-09 10:01:21,734] INFO in views: Fetching all medicines
+[2025-11-09 10:01:21,736] INFO in views: Fetching all medicines
+[2025-11-09 10:01:21,778] DEBUG in views: Fetched 13 medicines
+[2025-11-09 10:01:21,789] DEBUG in views: Fetched 13 medicines
+[2025-11-09 10:27:04,316] INFO in views: Fetching all medicines
+[2025-11-09 10:27:04,312] INFO in views: Fetching all medicines
+[2025-11-09 10:27:04,691] DEBUG in views: Fetched 13 medicines
+[2025-11-09 10:27:04,730] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:25:37,902] INFO in views: Fetching all medicines
+[2025-11-10 08:25:37,904] INFO in views: Fetching all medicines
+[2025-11-10 08:25:37,955] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:25:37,955] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:26:26,578] INFO in views: Fetching all medicines
+[2025-11-10 08:26:26,581] INFO in views: Fetching all medicines
+[2025-11-10 08:26:26,612] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:26:26,618] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:26:27,379] INFO in views: Fetching all medicines
+[2025-11-10 08:26:27,380] INFO in views: Fetching all medicines
+[2025-11-10 08:26:27,390] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:26:27,392] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:26:27,593] INFO in views: Fetching all medicines
+[2025-11-10 08:26:27,596] INFO in views: Fetching all medicines
+[2025-11-10 08:26:27,613] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:26:27,631] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:34:58,532] INFO in views: Fetching all medicines
+[2025-11-10 08:34:58,543] INFO in views: Fetching all medicines
+[2025-11-10 08:34:58,604] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:34:58,614] DEBUG in views: Fetched 13 medicines
+[2025-11-10 08:35:49,653] INFO in views: Creating a new medicine
+[2025-11-10 08:35:50,684] DEBUG in views: Medicine created successfully
+[2025-11-10 08:35:51,699] INFO in views: Fetching all medicines
+[2025-11-10 08:35:51,726] DEBUG in views: Fetched 14 medicines
+[2025-11-10 08:45:03,655] INFO in views: Fetching all medicines
+[2025-11-10 08:45:03,661] INFO in views: Fetching all medicines
+[2025-11-10 08:45:03,735] DEBUG in views: Fetched 14 medicines
+[2025-11-10 08:45:03,748] DEBUG in views: Fetched 14 medicines
+[2025-11-10 08:54:44,276] INFO in views: Fetching all medicines
+[2025-11-10 08:54:44,338] INFO in views: Fetching all medicines
+[2025-11-10 08:54:44,384] DEBUG in views: Fetched 14 medicines
+[2025-11-10 08:54:44,439] DEBUG in views: Fetched 14 medicines
+[2025-11-10 08:55:17,174] INFO in views: Fetching all medicines
+[2025-11-10 08:55:17,180] INFO in views: Fetching all medicines
+[2025-11-10 08:55:17,213] DEBUG in views: Fetched 14 medicines
+[2025-11-10 08:55:17,225] DEBUG in views: Fetched 14 medicines
+[2025-11-10 09:01:21,696] INFO in views: Fetching all medicines
+[2025-11-10 09:01:21,713] INFO in views: Fetching all medicines
+[2025-11-10 09:01:21,731] DEBUG in views: Fetched 14 medicines
+[2025-11-10 09:01:21,737] DEBUG in views: Fetched 14 medicines
+[2025-11-10 09:22:29,758] INFO in views: Fetching all medicines
+[2025-11-10 09:22:29,766] INFO in views: Fetching all medicines
+[2025-11-10 09:22:29,801] DEBUG in views: Fetched 14 medicines
+[2025-11-10 09:22:29,823] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:17:16,512] INFO in views: Fetching all medicines
+[2025-11-10 10:17:16,516] INFO in views: Fetching all medicines
+[2025-11-10 10:17:16,517] INFO in views: Fetching all medicines
+[2025-11-10 10:17:16,518] INFO in views: Fetching all medicines
+[2025-11-10 10:17:16,582] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:17:16,586] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:17:16,588] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:17:16,588] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:24:05,662] INFO in views: Fetching all medicines
+[2025-11-10 10:24:05,664] INFO in views: Fetching all medicines
+[2025-11-10 10:24:06,069] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:24:06,084] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:24:21,011] INFO in views: Fetching all medicines
+[2025-11-10 10:24:21,077] INFO in views: Fetching all medicines
+[2025-11-10 10:24:21,090] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:24:21,106] DEBUG in views: Fetched 14 medicines
+[2025-11-10 10:31:16,153] INFO in views: Creating a new medicine
+[2025-11-10 10:31:16,660] DEBUG in views: Medicine created successfully
+[2025-11-10 10:31:17,707] INFO in views: Fetching all medicines
+[2025-11-10 10:31:17,725] DEBUG in views: Fetched 15 medicines
+[2025-11-10 10:33:25,480] INFO in views: Creating a new medicine
+[2025-11-10 10:33:25,694] DEBUG in views: Medicine created successfully
+[2025-11-10 10:33:26,745] INFO in views: Fetching all medicines
+[2025-11-10 10:33:26,777] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:36:05,824] INFO in views: Fetching all medicines
+[2025-11-10 10:36:05,829] INFO in views: Fetching all medicines
+[2025-11-10 10:36:05,843] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:36:05,850] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:36:40,388] INFO in views: Creating a new medicine
+[2025-11-10 10:36:40,439] DEBUG in views: Medicine created successfully
+[2025-11-10 10:36:41,463] INFO in views: Fetching all medicines
+[2025-11-10 10:36:41,498] DEBUG in views: Fetched 17 medicines
+[2025-11-10 10:40:41,117] INFO in views: Fetching all medicines
+[2025-11-10 10:40:41,128] INFO in views: Fetching all medicines
+[2025-11-10 10:40:41,152] DEBUG in views: Fetched 17 medicines
+[2025-11-10 10:40:41,176] DEBUG in views: Fetched 17 medicines
+[2025-11-10 10:40:41,714] INFO in views: Fetching all medicines
+[2025-11-10 10:40:41,722] INFO in views: Fetching all medicines
+[2025-11-10 10:40:41,728] DEBUG in views: Fetched 17 medicines
+[2025-11-10 10:40:41,737] DEBUG in views: Fetched 17 medicines
+[2025-11-10 10:47:31,214] INFO in views: Deleting a medicine by id
+[2025-11-10 10:47:31,266] DEBUG in views: Medicine deleted successfully
+[2025-11-10 10:47:31,275] INFO in views: Fetching all medicines
+[2025-11-10 10:47:31,287] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:47:44,418] INFO in views: Fetching medicine with id 7
+[2025-11-10 10:47:44,434] WARNING in views: Medicine with id 7 does not exist
+[2025-11-10 10:47:44,679] ERROR in log: Internal Server Error: /medicine/deleteMedicine/7/
+Traceback (most recent call last):
+  File "C:\Users\ad\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\ad\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\base.py", line 220, in _get_response
+    response = response.render()
+  File "C:\Users\ad\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ad\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\response.py", line 74, in rendered_content
+    ret = renderer.render(self.data, accepted_media_type, context)
+  File "C:\Users\ad\AppData\Local\Programs\Python\Python314\Lib\site-packages\rest_framework\renderers.py", line 730, in render
+    template = loader.get_template(self.template)
+  File "C:\Users\ad\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: rest_framework/api.html
+[2025-11-10 10:49:00,050] INFO in views: Creating a new medicine
+[2025-11-10 10:49:00,057] WARNING in views: Validation failed: {'medicine_image': [ErrorDetail(string='The submitted data was not a file. Check the encoding type on the form.', code='invalid')]}
+[2025-11-10 10:52:22,545] INFO in views: Fetching all medicines
+[2025-11-10 10:52:22,574] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:52:22,589] INFO in views: Fetching all medicines
+[2025-11-10 10:52:22,604] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:56:49,301] INFO in views: Fetching all medicines
+[2025-11-10 10:56:49,318] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:56:49,325] INFO in views: Fetching all medicines
+[2025-11-10 10:56:49,347] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:59:35,336] INFO in views: Fetching all medicines
+[2025-11-10 10:59:35,368] DEBUG in views: Fetched 16 medicines
+[2025-11-10 10:59:35,375] INFO in views: Fetching all medicines
+[2025-11-10 10:59:35,382] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:03:45,546] INFO in views: Fetching all medicines
+[2025-11-10 11:03:45,584] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:03:45,598] INFO in views: Fetching all medicines
+[2025-11-10 11:03:45,615] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:04:49,721] INFO in views: Fetching all medicines
+[2025-11-10 11:04:49,735] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:04:49,741] INFO in views: Fetching all medicines
+[2025-11-10 11:04:49,752] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:18:03,078] INFO in views: Fetching all medicines
+[2025-11-10 11:18:03,116] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:18:03,131] INFO in views: Fetching all medicines
+[2025-11-10 11:18:03,147] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:18:03,421] INFO in views: Fetching all medicines
+[2025-11-10 11:18:03,434] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:18:03,443] INFO in views: Fetching all medicines
+[2025-11-10 11:18:03,471] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:19:28,437] INFO in views: Fetching all medicines
+[2025-11-10 11:19:28,450] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:19:28,457] INFO in views: Fetching all medicines
+[2025-11-10 11:19:28,466] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:19:28,513] INFO in views: Fetching all medicines
+[2025-11-10 11:19:28,523] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:19:28,531] INFO in views: Fetching all medicines
+[2025-11-10 11:19:28,539] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:34:04,547] INFO in views: Fetching all medicines
+[2025-11-10 11:34:04,554] INFO in views: Fetching all medicines
+[2025-11-10 11:34:04,562] INFO in views: Fetching all medicines
+[2025-11-10 11:34:04,568] INFO in views: Fetching all medicines
+[2025-11-10 11:34:04,589] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:34:04,591] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:34:04,603] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:34:04,610] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:34:21,979] INFO in views: Deleting a medicine by id
+[2025-11-10 11:34:22,031] DEBUG in views: Medicine deleted successfully
+[2025-11-10 11:34:22,036] INFO in views: Fetching all medicines
+[2025-11-10 11:34:22,050] DEBUG in views: Fetched 15 medicines
+[2025-11-10 11:34:38,994] INFO in views: Fetching all medicines
+[2025-11-10 11:34:38,997] INFO in views: Fetching all medicines
+[2025-11-10 11:34:39,008] DEBUG in views: Fetched 15 medicines
+[2025-11-10 11:34:39,010] DEBUG in views: Fetched 15 medicines
+[2025-11-10 11:34:46,027] INFO in views: Creating a new medicine
+[2025-11-10 11:34:46,033] WARNING in views: Validation failed: {'medicine_image': [ErrorDetail(string='The submitted data was not a file. Check the encoding type on the form.', code='invalid')]}
+[2025-11-10 11:55:53,950] INFO in views: Creating a new medicine
+[2025-11-10 11:55:54,220] DEBUG in views: Medicine created successfully
+[2025-11-10 11:55:55,291] INFO in views: Fetching all medicines
+[2025-11-10 11:55:55,342] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:56:25,798] INFO in views: Fetching all medicines
+[2025-11-10 11:56:25,801] INFO in views: Fetching all medicines
+[2025-11-10 11:56:25,813] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:56:25,820] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:56:26,987] INFO in views: Fetching all medicines
+[2025-11-10 11:56:26,994] INFO in views: Fetching all medicines
+[2025-11-10 11:56:26,999] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:56:27,022] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:56:28,157] INFO in views: Fetching all medicines
+[2025-11-10 11:56:28,161] INFO in views: Fetching all medicines
+[2025-11-10 11:56:28,172] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:56:28,174] DEBUG in views: Fetched 16 medicines
+[2025-11-10 11:56:38,407] INFO in views: Deleting a medicine by id
+[2025-11-10 11:56:38,439] DEBUG in views: Medicine deleted successfully
+[2025-11-10 11:56:38,449] INFO in views: Fetching all medicines
+[2025-11-10 11:56:38,485] DEBUG in views: Fetched 15 medicines
+[2025-11-10 11:56:43,774] INFO in views: Deleting a medicine by id
+[2025-11-10 11:56:43,806] DEBUG in views: Medicine deleted successfully
+[2025-11-10 11:56:43,815] INFO in views: Fetching all medicines
+[2025-11-10 11:56:43,829] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:03:55,954] INFO in views: Fetching all medicines
+[2025-11-10 12:03:55,974] INFO in views: Fetching all medicines
+[2025-11-10 12:03:55,978] INFO in views: Fetching all medicines
+[2025-11-10 12:03:55,984] INFO in views: Fetching all medicines
+[2025-11-10 12:03:56,005] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:03:56,007] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:03:56,019] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:03:56,029] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:17:31,923] ERROR in views: None
+[2025-11-10 12:27:12,718] INFO in views: Updating a medicine by id
+[2025-11-10 12:27:12,836] DEBUG in views: Medicine updated successfully
+[2025-11-10 12:27:13,862] INFO in views: Fetching all medicines
+[2025-11-10 12:27:13,888] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:27:49,314] INFO in views: Updating a medicine by id
+[2025-11-10 12:27:49,388] DEBUG in views: Medicine updated successfully
+[2025-11-10 12:27:50,402] INFO in views: Fetching all medicines
+[2025-11-10 12:27:50,423] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:28:09,883] INFO in views: Updating a medicine by id
+[2025-11-10 12:28:09,950] DEBUG in views: Medicine updated successfully
+[2025-11-10 12:28:10,967] INFO in views: Fetching all medicines
+[2025-11-10 12:28:10,983] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:29:24,721] INFO in views: Updating a medicine by id
+[2025-11-10 12:29:24,761] DEBUG in views: Medicine updated successfully
+[2025-11-10 12:29:25,779] INFO in views: Fetching all medicines
+[2025-11-10 12:29:25,793] DEBUG in views: Fetched 14 medicines
+[2025-11-10 12:30:56,628] INFO in views: Updating a medicine by id
+[2025-11-10 12:30:56,669] DEBUG in views: Medicine updated successfully
+[2025-11-10 12:30:57,693] INFO in views: Fetching all medicines
+[2025-11-10 12:30:57,726] DEBUG in views: Fetched 14 medicines
+[2025-11-10 13:03:30,797] INFO in views: Fetching all medicines
+[2025-11-10 13:03:30,802] INFO in views: Fetching all medicines
+[2025-11-10 13:03:30,959] DEBUG in views: Fetched 14 medicines
+[2025-11-10 13:03:30,961] DEBUG in views: Fetched 14 medicines
+[2025-11-10 13:03:31,074] INFO in views: Fetching all medicines
+[2025-11-10 13:03:31,078] INFO in views: Fetching all medicines
+[2025-11-10 13:03:31,095] DEBUG in views: Fetched 14 medicines
+[2025-11-10 13:03:31,105] DEBUG in views: Fetched 14 medicines
+[2025-11-10 14:06:02,049] INFO in views: Fetching all medicines
+[2025-11-10 14:06:02,051] INFO in views: Fetching all medicines
+[2025-11-10 14:06:02,071] DEBUG in views: Fetched 14 medicines
+[2025-11-10 14:06:02,075] DEBUG in views: Fetched 14 medicines
+[2025-11-10 14:08:04,882] INFO in views: Fetching all medicines
+[2025-11-10 14:08:04,885] INFO in views: Fetching all medicines
+[2025-11-10 14:08:04,895] DEBUG in views: Fetched 14 medicines
+[2025-11-10 14:08:04,896] DEBUG in views: Fetched 14 medicines
+[2025-11-10 14:08:20,456] INFO in views: Updating a medicine by id
+[2025-11-10 14:08:20,525] DEBUG in views: Medicine updated successfully
+[2025-11-10 14:08:21,539] INFO in views: Fetching all medicines
+[2025-11-10 14:08:21,561] DEBUG in views: Fetched 14 medicines
+[2025-11-10 14:08:34,318] INFO in views: Updating a medicine by id
+[2025-11-10 14:08:34,362] DEBUG in views: Medicine updated successfully
+[2025-11-10 14:08:35,376] INFO in views: Fetching all medicines
+[2025-11-10 14:08:35,390] DEBUG in views: Fetched 14 medicines
+[2025-11-10 16:08:33,798] INFO in views: Fetching medicine with id 2
+[2025-11-10 16:08:33,818] WARNING in views: Medicine with id 2 does not exist
+[2025-11-10 16:08:37,127] INFO in views: Fetching medicine with id 2
+[2025-11-10 16:08:37,153] WARNING in views: Medicine with id 2 does not exist
+[2025-11-10 16:08:38,715] INFO in views: Fetching medicine with id 2
+[2025-11-10 16:08:38,739] WARNING in views: Medicine with id 2 does not exist
+[2025-11-10 16:08:46,818] INFO in views: Fetching all medicines
+[2025-11-10 16:08:46,857] DEBUG in views: Fetched 14 medicines
+[2025-11-10 16:20:57,569] INFO in views: Fetching all medicines
+[2025-11-10 16:20:57,580] DEBUG in views: Fetched 14 medicines
+[2025-11-10 16:28:07,763] INFO in views: Updating a medicine by id
+[2025-11-10 16:28:07,770] WARNING in views: Medicine with id 1 does not exist
+[2025-11-10 18:30:55,058] INFO in views: Fetching all medicines
+[2025-11-10 18:30:55,075] INFO in views: Fetching all medicines
+[2025-11-10 18:30:55,091] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:30:55,092] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:31:45,349] INFO in views: Fetching all medicines
+[2025-11-10 18:31:45,354] INFO in views: Fetching all medicines
+[2025-11-10 18:31:45,358] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:31:45,364] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:32:07,212] INFO in views: Fetching all medicines
+[2025-11-10 18:32:07,214] INFO in views: Fetching all medicines
+[2025-11-10 18:32:07,244] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:32:07,245] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:38:41,667] INFO in views: Fetching all medicines
+[2025-11-10 18:38:41,675] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:38:41,688] INFO in views: Fetching all medicines
+[2025-11-10 18:38:41,696] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:38:55,117] INFO in views: Fetching all medicines
+[2025-11-10 18:38:55,124] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:38:55,132] INFO in views: Fetching all medicines
+[2025-11-10 18:38:55,136] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:41:28,198] INFO in views: Fetching all medicines
+[2025-11-10 18:41:28,199] INFO in views: Fetching all medicines
+[2025-11-10 18:41:28,202] DEBUG in views: Fetched 14 medicines
+[2025-11-10 18:41:28,207] DEBUG in views: Fetched 14 medicines
+[2025-11-10 21:28:49,682] INFO in views: Fetching all medicines
+[2025-11-10 21:28:49,688] INFO in views: Fetching all medicines
+[2025-11-10 21:28:49,702] DEBUG in views: Fetched 14 medicines
+[2025-11-10 21:28:49,708] DEBUG in views: Fetched 14 medicines
+[2025-11-10 21:29:31,318] INFO in views: Creating a new medicine
+[2025-11-10 21:29:31,880] DEBUG in views: Medicine created successfully
+[2025-11-10 21:29:32,922] INFO in views: Fetching all medicines
+[2025-11-10 21:29:32,932] DEBUG in views: Fetched 15 medicines
+[2025-11-10 21:29:50,250] INFO in views: Deleting a medicine by id
+[2025-11-10 21:29:50,288] DEBUG in views: Medicine deleted successfully
+[2025-11-10 21:29:50,307] INFO in views: Fetching all medicines
+[2025-11-10 21:29:50,314] DEBUG in views: Fetched 14 medicines
+[2025-11-10 21:29:58,787] INFO in views: Updating a medicine by id
+[2025-11-10 21:29:58,806] DEBUG in views: Medicine updated successfully
+[2025-11-10 21:29:59,831] INFO in views: Fetching all medicines
+[2025-11-10 21:29:59,842] DEBUG in views: Fetched 14 medicines
+[2025-11-10 21:30:10,583] INFO in views: Deleting a medicine by id
+[2025-11-10 21:30:10,603] DEBUG in views: Medicine deleted successfully
+[2025-11-10 21:30:10,627] INFO in views: Fetching all medicines
+[2025-11-10 21:30:10,634] DEBUG in views: Fetched 13 medicines
+[2025-11-10 21:30:13,171] INFO in views: Deleting a medicine by id
+[2025-11-10 21:30:13,183] DEBUG in views: Medicine deleted successfully
+[2025-11-10 21:30:13,227] INFO in views: Fetching all medicines
+[2025-11-10 21:30:13,232] DEBUG in views: Fetched 12 medicines
+[2025-11-10 21:30:15,915] INFO in views: Deleting a medicine by id
+[2025-11-10 21:30:15,933] DEBUG in views: Medicine deleted successfully
+[2025-11-10 21:30:15,974] INFO in views: Fetching all medicines
+[2025-11-10 21:30:15,980] DEBUG in views: Fetched 11 medicines
+[2025-11-10 21:30:19,079] INFO in views: Deleting a medicine by id
+[2025-11-10 21:30:19,095] DEBUG in views: Medicine deleted successfully
+[2025-11-10 21:30:19,130] INFO in views: Fetching all medicines
+[2025-11-10 21:30:19,139] DEBUG in views: Fetched 10 medicines
+[2025-11-10 21:30:21,809] INFO in views: Deleting a medicine by id
+[2025-11-10 21:30:21,828] DEBUG in views: Medicine deleted successfully
+[2025-11-10 21:30:21,871] INFO in views: Fetching all medicines
+[2025-11-10 21:30:21,873] DEBUG in views: Fetched 9 medicines
+[2025-11-10 21:30:25,339] INFO in views: Deleting a medicine by id
+[2025-11-10 21:30:25,353] DEBUG in views: Medicine deleted successfully
+[2025-11-10 21:30:25,371] INFO in views: Fetching all medicines
+[2025-11-10 21:30:25,375] DEBUG in views: Fetched 8 medicines
+[2025-11-10 21:30:28,300] INFO in views: Deleting a medicine by id
+[2025-11-10 21:30:28,314] DEBUG in views: Medicine deleted successfully
+[2025-11-10 21:30:28,335] INFO in views: Fetching all medicines
+[2025-11-10 21:30:28,339] DEBUG in views: Fetched 7 medicines
+[2025-11-10 21:31:19,102] INFO in views: Fetching all medicines
+[2025-11-10 21:31:19,104] DEBUG in views: Fetched 7 medicines
+[2025-11-10 21:31:19,121] INFO in views: Fetching all medicines
+[2025-11-10 21:31:19,124] DEBUG in views: Fetched 7 medicines
+[2025-11-10 21:31:24,617] INFO in views: Fetching all medicines
+[2025-11-10 21:31:24,621] DEBUG in views: Fetched 7 medicines
+[2025-11-10 21:31:24,634] INFO in views: Fetching all medicines
+[2025-11-10 21:31:24,638] DEBUG in views: Fetched 7 medicines
+[2025-11-10 21:35:14,482] INFO in views: Fetching all medicines
+[2025-11-10 21:35:14,486] DEBUG in views: Fetched 7 medicines
+[2025-11-10 21:35:14,487] INFO in views: Fetching all medicines
+[2025-11-10 21:35:14,493] DEBUG in views: Fetched 7 medicines

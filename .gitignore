@@ -1,0 +1,14 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+backend/medicine_images/
+.env
+# Ignore all uploaded media files
+backend/media/
+# backend/
+env/
+# medicine-ui/
+
+
+# Ignore all images inside React public/images
+
+
